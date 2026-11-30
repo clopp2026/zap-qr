@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-adsense-account" content="ca-pub-3011863730405213">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3011863730405213" crossorigin="anonymous"></script>
+    <title>Free QR Code Generator - ZAP QR</title>
+    <meta name="description" content="Create free QR codes for links, text, Wi-Fi and contacts, and download them as PNG or SVG. No sign-up, made right in your browser with ZAP QR.">
+    <link rel="canonical" href="https://qr.zappying.com/en/">
+    <link rel="alternate" hreflang="ko" href="https://qr.zappying.com/">
+    <link rel="alternate" hreflang="en" href="https://qr.zappying.com/en/">
+    <link rel="alternate" hreflang="x-default" href="https://qr.zappying.com/en/">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <meta name="theme-color" content="#090d16">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ZAPPYING">
+    <meta property="og:title" content="Free QR Code Generator - ZAP QR">
+    <meta property="og:description" content="Create free QR codes for links, text, Wi-Fi and contacts, and download them as PNG or SVG. No sign-up, made right in your browser with ZAP QR.">
+    <meta property="og:url" content="https://qr.zappying.com/en/">
+    <meta property="og:image" content="https://qr.zappying.com/og-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "ZAP QR", "url": "https://qr.zappying.com/en/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "en", "description": "Create free QR codes for links, text, Wi-Fi and contacts, and download them as PNG or SVG. No sign-up, made right in your browser with ZAP QR.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "isPartOf": {"@type": "WebSite", "name": "ZAPPYING", "url": "https://zappying.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is ZAP QR free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It's free with no sign-up, and you can use the QR codes you make for personal or commercial purposes. They never expire."}}, {"@type": "Question", "name": "Is what I enter stored on a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. QR codes are generated in your browser, and your links, Wi-Fi passwords and contacts are never sent or stored anywhere."}}, {"@type": "Question", "name": "How does a Wi-Fi QR code work?", "acceptedAnswer": {"@type": "Answer", "text": "Scan it with a phone camera and the phone joins the network without typing the password. Most Android phones and iPhones support it."}}, {"@type": "Question", "name": "What's the difference between PNG and SVG?", "acceptedAnswer": {"@type": "Answer", "text": "PNG is an image you can drop into chats and documents. SVG is a vector file that stays sharp at any size, so it's best for print."}}, {"@type": "Question", "name": "My QR code won't scan.", "acceptedAnswer": {"@type": "Answer", "text": "Increase the contrast between the QR color and background and keep the margin at 2 or more. Longer content makes denser codes, so shorter links scan more easily."}}]}]}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+    <script>try { if (localStorage.getItem('zapip-theme') === 'light') { document.documentElement.classList.remove('dark'); document.documentElement.classList.add('light'); } } catch (e) {}</script>
+    <style>
+        :root { --bg:#090d16; --card:#0f172a; --well:#090d16; --border:#1e293b; --text:#cbd5e1; --head:#ffffff; --muted:#94a3b8; --dim:#64748b; --em:#34d399; --em-strong:#10b981; --cy:#22d3ee; --glow1:rgba(16,185,129,.12); --glow2:rgba(6,182,212,.10); --warn:#fbbf24; color-scheme:dark; }
+        html.light { --bg:#f1f5f9; --card:#ffffff; --well:#f8fafc; --border:#e2e8f0; --text:#334155; --head:#0f172a; --muted:#475569; --dim:#64748b; --em:#059669; --em-strong:#10b981; --cy:#0891b2; --glow1:rgba(16,185,129,.10); --glow2:rgba(6,182,212,.08); --warn:#b45309; color-scheme:light; }
+        * { box-sizing:border-box; }
+        body { margin:0; color:var(--text); font-family:Inter,'Apple SD Gothic Neo','Malgun Gothic',sans-serif; -webkit-font-smoothing:antialiased; word-break:keep-all; overflow-wrap:break-word; min-height:100vh; display:flex; flex-direction:column;
+               background:radial-gradient(ellipse 45% 40% at 85% 0%, var(--glow1), transparent 70%) no-repeat, radial-gradient(ellipse 40% 35% at 0% 25%, var(--glow2), transparent 70%) no-repeat, var(--bg); }
+        a { color:inherit; text-decoration:none; }
+        .wrap { width:100%; max-width:1080px; margin:0 auto; padding:0 20px; }
+        header { position:sticky; top:0; z-index:20; border-bottom:1px solid var(--border); background:color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter:blur(10px); }
+        header .wrap { height:64px; display:flex; align-items:center; justify-content:space-between; gap:10px; }
+        .logo { display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; color:var(--head); letter-spacing:-.02em; }
+        .logo b { color:var(--em); font-weight:800; }
+        .logo-mark { width:36px; height:36px; border-radius:12px; display:grid; place-items:center; background:linear-gradient(135deg,#10b981,#06b6d4); color:#090d16; }
+        .actions { display:flex; align-items:center; gap:8px; }
+        .lang { display:flex; border:1px solid var(--border); background:var(--card); border-radius:999px; padding:2px; font:600 12px 'JetBrains Mono',monospace; }
+        .lang span, .lang a { padding:4px 10px; border-radius:999px; color:var(--dim); }
+        .lang .on { background:var(--em-strong); color:#020617; }
+        .icon-btn { width:40px; height:40px; border-radius:12px; border:1px solid var(--border); background:var(--card); color:var(--muted); cursor:pointer; display:grid; place-items:center; font-size:15px; }
+        .icon-btn:hover { color:var(--head); }
+        main { flex:1; }
+        .ad { margin:20px 0; border:1px dashed var(--border); border-radius:16px; padding:12px; display:flex; justify-content:space-between; align-items:center; font:500 11px 'JetBrains Mono',monospace; color:var(--dim); background:color-mix(in srgb, var(--card) 40%, transparent); }
+        .ad span:first-child { background:var(--border); color:var(--muted); padding:2px 8px; border-radius:6px; font-size:10px; }
+        .hero { text-align:center; padding:36px 0 28px; }
+        .badge { display:inline-block; font:600 12px 'JetBrains Mono',monospace; color:var(--em); border:1px solid color-mix(in srgb, var(--em) 30%, transparent); background:color-mix(in srgb, var(--em) 8%, transparent); padding:6px 12px; border-radius:999px; }
+        h1 { margin:18px 0 14px; font-size:clamp(32px,5.5vw,54px); line-height:1.12; letter-spacing:-.03em; color:var(--head); font-weight:800; }
+        h1 span { background:linear-gradient(90deg,var(--em),var(--cy)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+        .lead { max-width:620px; margin:0 auto; font-size:17px; line-height:1.75; color:var(--muted); text-wrap:balance; }
+        .nw { white-space:nowrap; }
+        .tool { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:16px; align-items:start; }
+        .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:22px; }
+        .tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:5px; border-radius:14px; background:var(--well); border:1px solid var(--border); margin-bottom:18px; }
+        .tab { border:0; background:transparent; color:var(--muted); padding:10px 6px; border-radius:10px; font:600 14px Inter,'Apple SD Gothic Neo',sans-serif; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:7px; }
+        .tab.on { background:var(--em-strong); color:#020617; }
+        .panel { display:none; gap:12px; }
+        .panel.on { display:grid; }
+        label.f { display:grid; gap:6px; font-size:13px; font-weight:600; color:var(--muted); }
+        input[type=text], input[type=url], input[type=tel], input[type=email], input[type=password], textarea, select {
+            width:100%; padding:12px 14px; border-radius:12px; border:1px solid var(--border); background:var(--well); color:var(--head); font:14px 'JetBrains Mono',monospace; outline:none; }
+        textarea { min-height:110px; resize:vertical; font-family:Inter,'Apple SD Gothic Neo',sans-serif; }
+        input:focus, textarea:focus, select:focus { border-color:var(--em-strong); }
+        .row2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+        .check { display:flex; align-items:center; gap:8px; font-size:13px; color:var(--muted); }
+        .pw { position:relative; } .pw button { position:absolute; right:8px; top:50%; transform:translateY(-50%); border:0; background:transparent; color:var(--dim); cursor:pointer; padding:6px; }
+        .design { margin-top:20px; padding-top:18px; border-top:1px solid var(--border); display:grid; gap:14px; }
+        .design h3, .side h3 { margin:0; font-size:13px; letter-spacing:.06em; text-transform:uppercase; font-family:'JetBrains Mono',monospace; color:var(--em); }
+        .colors { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+        .color { display:flex; align-items:center; gap:10px; padding:8px 10px; border:1px solid var(--border); border-radius:12px; background:var(--well); }
+        .color input[type=color] { width:34px; height:34px; border:0; padding:0; background:none; cursor:pointer; border-radius:8px; }
+        .color code { font:13px 'JetBrains Mono',monospace; color:var(--head); }
+        .range { display:grid; gap:6px; }
+        .range .top { display:flex; justify-content:space-between; font-size:13px; font-weight:600; color:var(--muted); }
+        .range output { font-family:'JetBrains Mono',monospace; color:var(--head); }
+        input[type=range] { width:100%; accent-color:var(--em-strong); }
+        .ecc { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; }
+        .ecc button { padding:8px 4px; border-radius:10px; border:1px solid var(--border); background:var(--well); color:var(--muted); font:600 12px 'JetBrains Mono',monospace; cursor:pointer; }
+        .ecc button.on { border-color:var(--em-strong); color:var(--em); background:color-mix(in srgb, var(--em) 10%, var(--well)); }
+        .side { position:sticky; top:84px; display:grid; gap:14px; }
+        .stage { aspect-ratio:1; border-radius:16px; border:1px solid var(--border); background:repeating-conic-gradient(color-mix(in srgb, var(--border) 60%, transparent) 0% 25%, transparent 0% 50%) 50% / 18px 18px; display:grid; place-items:center; overflow:hidden; padding:14px; }
+        .stage canvas { width:100%; height:100%; object-fit:contain; image-rendering:pixelated; border-radius:6px; }
+        .stage .ph { text-align:center; color:var(--dim); font-size:14px; padding:20px; }
+        .stage .ph i { font-size:40px; display:block; margin-bottom:10px; opacity:.6; }
+        .meta { font:12px 'JetBrains Mono',monospace; color:var(--dim); text-align:center; min-height:16px; }
+        .msg { font-size:13px; color:var(--warn); line-height:1.6; display:none; }
+        .msg.show { display:block; }
+        .btns { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+        .btn { border:0; cursor:pointer; padding:12px 10px; border-radius:12px; font:700 14px Inter,'Apple SD Gothic Neo',sans-serif; display:flex; align-items:center; justify-content:center; gap:8px; background:var(--em-strong); color:#020617; }
+        .btn.sub { background:var(--well); color:var(--head); border:1px solid var(--border); }
+        .btn.wide { grid-column:1 / -1; }
+        .btn:disabled { opacity:.45; cursor:not-allowed; }
+        .sec-k { font:600 12px 'JetBrains Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--em); }
+        .sec-h { margin:4px 0 16px; font-size:clamp(22px,3vw,26px); color:var(--head); letter-spacing:-.01em; }
+        .grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+        .tip i { color:var(--em); font-size:20px; }
+        .tip h4 { margin:12px 0 6px; color:var(--head); font-size:16px; }
+        .tip p { margin:0; color:var(--muted); font-size:14px; line-height:1.7; }
+        details { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px 18px; }
+        details + details { margin-top:10px; }
+        summary { cursor:pointer; list-style:none; font-weight:700; color:var(--head); display:flex; justify-content:space-between; gap:12px; }
+        summary::-webkit-details-marker { display:none; }
+        summary i { color:var(--dim); transition:transform .2s; margin-top:4px; }
+        details[open] summary i { transform:rotate(180deg); }
+        details p { margin:10px 0 0; color:var(--muted); font-size:14px; line-height:1.75; }
+        section.block { margin-top:48px; }
+        footer { margin-top:56px; border-top:1px solid var(--border); padding:26px 0; font-size:13px; color:var(--dim); }
+        footer .wrap { display:flex; flex-wrap:wrap; gap:10px 18px; justify-content:space-between; }
+        footer nav { display:flex; gap:16px; } footer a:hover { color:var(--head); }
+        .toast { position:fixed; left:50%; bottom:24px; transform:translate(-50%,20px); opacity:0; background:var(--card); color:var(--head); border:1px solid var(--em-strong); padding:10px 16px; border-radius:12px; font-size:14px; transition:.25s; pointer-events:none; z-index:50; max-width:90vw; text-align:center; }
+        .toast.show { opacity:1; transform:translate(-50%,0); }
+        @media (max-width:860px) { .tool { grid-template-columns:1fr; } .side { position:static; order:-1; } .stage { max-width:360px; width:100%; margin:0 auto; } }
+        @media (max-width:640px) { .hero { padding:24px 0 20px; } .lead { font-size:15.5px; } .card { padding:16px; } .tab { font-size:13px; padding:9px 4px; gap:5px; } .tab i { display:none; } .row2, .colors { grid-template-columns:1fr; } .ad span:last-child { display:none; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrap">
+            <a class="logo" href="./"><span class="logo-mark"><i class="fa-solid fa-qrcode"></i></span>ZAP <b>QR</b></a>
+            <div class="actions">
+                <div class="lang"><a href="../" hreflang="ko">KO</a><span class="on">EN</span></div>
+                <a class="icon-btn" href="https://zappying.com/en/" title="ZAPPYING home" aria-label="ZAPPYING home"><i class="fa-solid fa-house"></i></a>
+                <button class="icon-btn" onclick="toggleTheme()" title="Toggle light / dark mode" aria-label="Toggle light / dark mode"><i id="theme-icon" class="fa-solid fa-sun"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <div class="ad"><span>AD SLOT</span><span>Google AdSense Ready</span></div>
+
+        <section class="hero">
+            <span class="badge">Free QR code generator</span>
+            <h1>QR codes, <span>in a flash.</span></h1>
+            <p class="lead"><span class="nw">Turn links, text, Wi-Fi and contacts</span> <span class="nw">into QR codes instantly</span> <span class="nw">and save them as PNG or SVG.</span></p>
+        </section>
+
+        <section class="tool" aria-label="ZAP QR">
+            <div class="card">
+                <div class="tabs" role="tablist"><button type="button" class="tab on" data-mode="url"><i class="fa-solid fa-link"></i>Link</button><button type="button" class="tab" data-mode="text"><i class="fa-solid fa-font"></i>Text</button><button type="button" class="tab" data-mode="wifi"><i class="fa-solid fa-wifi"></i>Wi-Fi</button><button type="button" class="tab" data-mode="vcard"><i class="fa-solid fa-address-card"></i>Contact</button></div>
+
+                <div class="panel on" id="p-url">
+                    <label class="f">Website URL<input type="url" id="in-url" placeholder="https://example.com" value="https://zappying.com" autocomplete="off"></label>
+                </div>
+                <div class="panel" id="p-text">
+                    <label class="f">Content<textarea id="in-text" placeholder="Type what the QR code should contain"></textarea></label>
+                </div>
+                <div class="panel" id="p-wifi">
+                    <label class="f">Network name (SSID)<input type="text" id="in-ssid" placeholder="e.g. MyHome_5G" autocomplete="off"></label>
+                    <div class="row2">
+                        <label class="f">Security<select id="in-sec"><option value="WPA">WPA / WPA2 / WPA3</option><option value="WEP">WEP</option><option value="nopass">None (open)</option></select></label>
+                        <label class="f" id="pass-wrap">Password<span class="pw"><input type="password" id="in-pass" placeholder="Wi-Fi password" autocomplete="new-password"><button type="button" id="pw-toggle" aria-label="show"><i class="fa-regular fa-eye"></i></button></span></label>
+                    </div>
+                    <label class="check"><input type="checkbox" id="in-hidden"> Hidden network</label>
+                </div>
+                <div class="panel" id="p-vcard">
+                    <div class="row2">
+                        <label class="f">Name<input type="text" id="in-name" placeholder="Jane Doe" autocomplete="off"></label>
+                        <label class="f">Phone<input type="tel" id="in-tel" placeholder="+1 555 123 4567" autocomplete="off"></label>
+                    </div>
+                    <div class="row2">
+                        <label class="f">Email<input type="email" id="in-email" placeholder="name@example.com" autocomplete="off"></label>
+                        <label class="f">Company<input type="text" id="in-org" placeholder="Company name" autocomplete="off"></label>
+                    </div>
+                    <label class="f">Website<input type="url" id="in-web" placeholder="https://" autocomplete="off"></label>
+                </div>
+
+                <div class="design">
+                    <h3>Design</h3>
+                    <div class="colors">
+                        <label class="color"><input type="color" id="fg" value="#0f172a"><span><span style="display:block;font-size:12px;color:var(--dim)">QR color</span><code id="fg-code">#0F172A</code></span></label>
+                        <label class="color"><input type="color" id="bg" value="#ffffff"><span><span style="display:block;font-size:12px;color:var(--dim)">Background</span><code id="bg-code">#FFFFFF</code></span></label>
+                    </div>
+                    <div class="row2">
+                        <div class="range"><div class="top"><span>Size</span><output id="size-out">512px</output></div><input type="range" id="size" min="128" max="1024" step="32" value="512"></div>
+                        <div class="range"><div class="top"><span>Margin</span><output id="margin-out">2</output></div><input type="range" id="margin" min="0" max="8" step="1" value="2"></div>
+                    </div>
+                    <div class="range"><div class="top"><span>Error correction</span></div><div class="ecc"><button type="button" data-ecc="L" class="">L · 7%</button><button type="button" data-ecc="M" class="on">M · 15%</button><button type="button" data-ecc="Q" class="">Q · 25%</button><button type="button" data-ecc="H" class="">H · 30%</button></div></div>
+                </div>
+            </div>
+
+            <aside class="card side">
+                <h3>Preview</h3>
+                <div class="stage"><canvas id="qr" style="display:none"></canvas><div class="ph" id="ph"><i class="fa-solid fa-qrcode"></i>Start typing and your QR code appears instantly.</div></div>
+                <div class="meta" id="meta"></div>
+                <div class="msg" id="msg"></div>
+                <div class="btns">
+                    <button class="btn" id="dl-png" disabled><i class="fa-solid fa-download"></i>Download PNG</button>
+                    <button class="btn sub" id="dl-svg" disabled><i class="fa-solid fa-vector-square"></i>Download SVG</button>
+                    <button class="btn sub wide" id="cp-img" disabled><i class="fa-regular fa-copy"></i>Copy image</button>
+                </div>
+            </aside>
+        </section>
+
+        <div class="ad"><span>IN-CONTENT AD</span><span>Responsive Unit</span></div>
+
+        <section class="block">
+            <div class="sec-k">QR Code Guide</div>
+            <h2 class="sec-h">Tips for QR codes that scan every time</h2>
+            <div class="grid3">
+                <div class="card tip"><i class="fa-solid fa-circle-half-stroke"></i><h4>Keep strong contrast</h4><p>Dark codes on a light background scan best. If you change colors, keep them very different.</p></div>
+                <div class="card tip"><i class="fa-solid fa-up-right-and-down-left-from-center"></i><h4>Print it big enough</h4><p>Use at least 2 cm (0.8 in) on business cards and posters, and bigger for banners seen from afar. SVG stays sharp at any size.</p></div>
+                <div class="card tip"><i class="fa-solid fa-shield-halved"></i><h4>Pick the right error correction</h4><p>If the code may get covered or dirty, choose Q or H. Higher levels hold fewer characters.</p></div>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="sec-k">FAQ</div>
+            <h2 class="sec-h">Frequently Asked Questions</h2>
+            <details><summary><span>Is ZAP QR free?</span><i class="fa-solid fa-chevron-down"></i></summary><p>Yes. It&#x27;s free with no sign-up, and you can use the QR codes you make for personal or commercial purposes. They never expire.</p></details>
+            <details><summary><span>Is what I enter stored on a server?</span><i class="fa-solid fa-chevron-down"></i></summary><p>No. QR codes are generated in your browser, and your links, Wi-Fi passwords and contacts are never sent or stored anywhere.</p></details>
+            <details><summary><span>How does a Wi-Fi QR code work?</span><i class="fa-solid fa-chevron-down"></i></summary><p>Scan it with a phone camera and the phone joins the network without typing the password. Most Android phones and iPhones support it.</p></details>
+            <details><summary><span>What&#x27;s the difference between PNG and SVG?</span><i class="fa-solid fa-chevron-down"></i></summary><p>PNG is an image you can drop into chats and documents. SVG is a vector file that stays sharp at any size, so it&#x27;s best for print.</p></details>
+            <details><summary><span>My QR code won&#x27;t scan.</span><i class="fa-solid fa-chevron-down"></i></summary><p>Increase the contrast between the QR color and background and keep the margin at 2 or more. Longer content makes denser codes, so shorter links scan more easily.</p></details>
+        </section>
+
+        <div class="ad"><span>BOTTOM AD</span><span>Responsive Unit</span></div>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <span>© 2026 ZAPPYING</span>
+            <nav><a href="https://zappying.com/en/">ZAPPYING</a><a href="https://ip.zappying.com/en/">ZAP IP</a><a href="https://zappying.com/privacy.html">Privacy Policy</a></nav>
+        </div>
+    </footer>
+    <div class="toast" id="toast" role="status"></div>
+
+    <script>
+    (function () {
+        const L = {"copied": "QR code image copied.", "copyfail": "Copying images isn't supported in this browser. Please use Download PNG.", "saved": "Saved.", "toolong": "This is too long to fit in a QR code. Shorten it or lower the error correction level.", "libfail": "Couldn't load the QR module. Check your connection and refresh.", "contrast": "If the QR color is lighter than the background, some cameras may not scan it. A dark QR color is recommended.", "info": "{n}×{n} modules · {b} bytes"};
+        const $ = id => document.getElementById(id);
+        let mode = 'url', ecc = 'M', lastQR = null;
+
+        function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2400); }
+        function esc(v) { return String(v).replace(/([\\;,:"])/g, '\\$1'); }
+
+        function payload() {
+            if (mode === 'url') { let v = $('in-url').value.trim(); if (!v) return ''; if (!/^[a-z][a-z0-9+.-]*:/i.test(v)) v = 'https://' + v; return v; }
+            if (mode === 'text') return $('in-text').value;
+            if (mode === 'wifi') {
+                const s = $('in-ssid').value; if (!s) return '';
+                const sec = $('in-sec').value, p = $('in-pass').value;
+                return 'WIFI:T:' + sec + ';S:' + esc(s) + ';' + (sec !== 'nopass' ? 'P:' + esc(p) + ';' : '') + ($('in-hidden').checked ? 'H:true;' : '') + ';';
+            }
+            const n = $('in-name').value.trim(), tel = $('in-tel').value.trim(), em = $('in-email').value.trim(), org = $('in-org').value.trim(), web = $('in-web').value.trim();
+            if (!n && !tel && !em) return '';
+            const lines = ['BEGIN:VCARD', 'VERSION:3.0', 'N:' + n + ';;;;', 'FN:' + n];
+            if (org) lines.push('ORG:' + org); if (tel) lines.push('TEL;TYPE=CELL:' + tel); if (em) lines.push('EMAIL:' + em); if (web && web !== 'https://') lines.push('URL:' + web);
+            lines.push('END:VCARD'); return lines.join('\r\n');
+        }
+
+        function lum(hex) { const c = [1,3,5].map(i => parseInt(hex.substr(i,2),16)/255).map(v => v <= .03928 ? v/12.92 : Math.pow((v+.055)/1.055, 2.4)); return .2126*c[0] + .7152*c[1] + .0722*c[2]; }
+
+        function render() {
+            const data = payload(), cv = $('qr'), ph = $('ph'), msg = $('msg');
+            const fg = $('fg').value, bg = $('bg').value, size = +$('size').value, margin = +$('margin').value;
+            $('fg-code').textContent = fg.toUpperCase(); $('bg-code').textContent = bg.toUpperCase();
+            $('size-out').textContent = size + 'px'; $('margin-out').textContent = margin;
+            msg.classList.remove('show');
+            const warn = lum(fg) > lum(bg);
+            if (typeof qrcode === 'undefined') { msg.textContent = L.libfail; msg.classList.add('show'); return; }
+            if (!data) { lastQR = null; cv.style.display = 'none'; ph.style.display = ''; $('meta').textContent = ''; setBtns(false); if (warn) { msg.textContent = L.contrast; msg.classList.add('show'); } return; }
+            let qr;
+            try { qr = qrcode(0, ecc); qr.addData(data, 'Byte'); qr.make(); }
+            catch (e) { lastQR = null; cv.style.display = 'none'; ph.style.display = ''; msg.textContent = L.toolong; msg.classList.add('show'); $('meta').textContent = ''; setBtns(false); return; }
+            const n = qr.getModuleCount(), total = n + margin * 2, cell = Math.max(1, Math.floor(size / total)), px = cell * total;
+            cv.width = px; cv.height = px;
+            const ctx = cv.getContext('2d'); ctx.fillStyle = bg; ctx.fillRect(0, 0, px, px); ctx.fillStyle = fg;
+            for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) ctx.fillRect((c + margin) * cell, (r + margin) * cell, cell, cell);
+            lastQR = { qr, n, margin, fg, bg, cell, px };
+            cv.style.display = 'block'; ph.style.display = 'none';
+            $('meta').textContent = L.info.replace(/\{n\}/g, n).replace('{b}', new TextEncoder().encode(data).length) + ' · ' + px + 'px';
+            if (warn) { msg.textContent = L.contrast; msg.classList.add('show'); }
+            setBtns(true);
+        }
+        function setBtns(on) { ['dl-png','dl-svg','cp-img'].forEach(id => $(id).disabled = !on); }
+
+        function fname(ext) { return 'zap-qr-' + mode + '.' + ext; }
+        function download(blob, name) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); }
+        function svgString() {
+            const { qr, n, margin, fg, bg } = lastQR, t = n + margin * 2; let d = '';
+            for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) d += 'M' + (c + margin) + ' ' + (r + margin) + 'h1v1h-1z';
+            return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + t + ' ' + t + '" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="' + bg + '"/><path d="' + d + '" fill="' + fg + '"/></svg>';
+        }
+
+        document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
+            mode = b.dataset.mode;
+            document.querySelectorAll('.tab').forEach(x => x.classList.toggle('on', x === b));
+            document.querySelectorAll('.panel').forEach(p => p.classList.toggle('on', p.id === 'p-' + mode));
+            render();
+        }));
+        document.querySelectorAll('.ecc button').forEach(b => b.addEventListener('click', () => {
+            ecc = b.dataset.ecc; document.querySelectorAll('.ecc button').forEach(x => x.classList.toggle('on', x === b)); render();
+        }));
+        document.querySelectorAll('input, textarea, select').forEach(el => el.addEventListener('input', render));
+        $('in-sec').addEventListener('change', () => { $('pass-wrap').style.display = $('in-sec').value === 'nopass' ? 'none' : ''; render(); });
+        $('pw-toggle').addEventListener('click', () => { const i = $('in-pass'); i.type = i.type === 'password' ? 'text' : 'password'; });
+        $('dl-png').addEventListener('click', () => { if (!lastQR) return; $('qr').toBlob(b => { download(b, fname('png')); toast(L.saved); }, 'image/png'); });
+        $('dl-svg').addEventListener('click', () => { if (!lastQR) return; download(new Blob([svgString()], { type: 'image/svg+xml' }), fname('svg')); toast(L.saved); });
+        $('cp-img').addEventListener('click', () => {
+            if (!lastQR) return;
+            if (!navigator.clipboard || typeof ClipboardItem === 'undefined') { toast(L.copyfail); return; }
+            $('qr').toBlob(b => navigator.clipboard.write([new ClipboardItem({ 'image/png': b })]).then(() => toast(L.copied)).catch(() => toast(L.copyfail)), 'image/png');
+        });
+
+        window.addEventListener('load', () => {
+            if (typeof qrcode !== 'undefined') qrcode.stringToBytes = s => Array.from(new TextEncoder().encode(s));
+            render();
+        });
+    })();
+
+    function applyThemeIcon() { const i = document.getElementById('theme-icon'); if (i) i.className = document.documentElement.classList.contains('light') ? 'fa-solid fa-moon' : 'fa-solid fa-sun'; }
+    function toggleTheme() { const r = document.documentElement; const l = !r.classList.contains('light'); r.classList.toggle('light', l); r.classList.toggle('dark', !l); try { localStorage.setItem('zapip-theme', l ? 'light' : 'dark'); } catch (e) {} applyThemeIcon(); }
+    applyThemeIcon();
+    </script>
+</body>
+</html>
