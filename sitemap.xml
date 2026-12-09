@@ -12,4 +12,16 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://qr.zappying.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://qr.zappying.com/en/"/>
   </url>
+  <url>
+    <loc>https://qr.zappying.com/scan/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://qr.zappying.com/scan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qr.zappying.com/en/scan/"/>
+  </url>
+  <url>
+    <loc>https://qr.zappying.com/en/scan/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://qr.zappying.com/scan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qr.zappying.com/en/scan/"/>
+  </url>
 </urlset>

@@ -31,6 +31,8 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
     
     <style>
+.qnav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 16px}.qnav .tl{padding:11px 6px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none}
+
         :root { --bg:#090d16; --card:#0f172a; --well:#090d16; --border:#1e293b; --text:#cbd5e1; --head:#ffffff; --muted:#94a3b8; --dim:#64748b; --em:#34d399; --em-strong:#10b981; --cy:#22d3ee; --glow1:rgba(16,185,129,.12); --glow2:rgba(6,182,212,.10); --warn:#fbbf24; color-scheme:dark; }
         html.light { --bg:#f1f5f9; --card:#ffffff; --well:#f8fafc; --border:#e2e8f0; --text:#334155; --head:#0f172a; --muted:#475569; --dim:#64748b; --em:#059669; --em-strong:#10b981; --cy:#0891b2; --glow1:rgba(16,185,129,.10); --glow2:rgba(6,182,212,.08); --warn:#b45309; color-scheme:light; }
         * { box-sizing:border-box; }
@@ -228,6 +230,7 @@ input[type=checkbox]:checked::after{content:'';width:5px;height:10px;border:soli
             <p class="lead"><span class="nw">Turn links, text, Wi-Fi and contacts</span> <span class="nw">into QR codes instantly</span> <span class="nw">and save them as PNG or SVG.</span></p>
         </section>
 
+        <nav class="tools qnav"><a class="tl on" href="./"><i class="fa-solid fa-qrcode"></i>Create QR</a><a class="tl" href="scan/"><i class="fa-solid fa-camera"></i>Scan QR</a></nav>
         <section class="tool" aria-label="ZAP QR">
             <div class="card">
                 <div class="tabs" role="tablist"><button type="button" class="tab on" data-mode="url"><i class="fa-solid fa-link"></i>Link</button><button type="button" class="tab" data-mode="text"><i class="fa-solid fa-font"></i>Text</button><button type="button" class="tab" data-mode="wifi"><i class="fa-solid fa-wifi"></i>Wi-Fi</button><button type="button" class="tab" data-mode="vcard"><i class="fa-solid fa-address-card"></i>Contact</button></div>

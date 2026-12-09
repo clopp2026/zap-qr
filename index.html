@@ -31,6 +31,8 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
     
     <style>
+.qnav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 16px}.qnav .tl{padding:11px 6px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none}
+
         :root { --bg:#090d16; --card:#0f172a; --well:#090d16; --border:#1e293b; --text:#cbd5e1; --head:#ffffff; --muted:#94a3b8; --dim:#64748b; --em:#34d399; --em-strong:#10b981; --cy:#22d3ee; --glow1:rgba(16,185,129,.12); --glow2:rgba(6,182,212,.10); --warn:#fbbf24; color-scheme:dark; }
         html.light { --bg:#f1f5f9; --card:#ffffff; --well:#f8fafc; --border:#e2e8f0; --text:#334155; --head:#0f172a; --muted:#475569; --dim:#64748b; --em:#059669; --em-strong:#10b981; --cy:#0891b2; --glow1:rgba(16,185,129,.10); --glow2:rgba(6,182,212,.08); --warn:#b45309; color-scheme:light; }
         * { box-sizing:border-box; }
@@ -228,6 +230,7 @@ input[type=checkbox]:checked::after{content:'';width:5px;height:10px;border:soli
             <p class="lead"><span class="nw">링크·텍스트·와이파이·연락처를</span> <span class="nw">바로 QR 코드로 만들고</span> <span class="nw">PNG·SVG로 저장하세요.</span></p>
         </section>
 
+        <nav class="tools qnav"><a class="tl on" href="./"><i class="fa-solid fa-qrcode"></i>QR 만들기</a><a class="tl" href="scan/"><i class="fa-solid fa-camera"></i>QR 읽기</a></nav>
         <section class="tool" aria-label="ZAP QR">
             <div class="card">
                 <div class="tabs" role="tablist"><button type="button" class="tab on" data-mode="url"><i class="fa-solid fa-link"></i>링크</button><button type="button" class="tab" data-mode="text"><i class="fa-solid fa-font"></i>텍스트</button><button type="button" class="tab" data-mode="wifi"><i class="fa-solid fa-wifi"></i>와이파이</button><button type="button" class="tab" data-mode="vcard"><i class="fa-solid fa-address-card"></i>연락처</button></div>
